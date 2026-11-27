@@ -88,7 +88,7 @@ button{
     display: flex;
     flex-direction: column;
     text-align: center;
-    padding: 0 350px 150px;
+    padding: 0 350px 130px;
 }
 
 .items{
@@ -121,6 +121,29 @@ button{
     font-size: 18px;
     color: #737578;
     margin: 0;
+}
+
+.third{
+    display: flex;
+    flex-direction: column;
+    
+    padding: 100px 350px 100px;
+    background-color:#E5E7EB;
+}
+
+.quote{
+    font-size:36px ;
+    font-weight: 300;
+    color:#1F2937 ;
+    font-style: italic;
+}
+
+.author{
+    align-self: flex-end;
+    font-weight: bold;
+    font-size: 22px;
+    padding-right: 55px;
+
 }
 
 
